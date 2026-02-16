@@ -1,0 +1,41 @@
+Задание 2: проектирование API
+1.	Метод GET. GET /api/v1/partners Так же можно добавить параметры запросы, такие как местоположение(lat, lng) и локальное время(timezone). 
+GET /api/v1/partners?lat=(значение)&lng=(значение)&timezone=(значение)
+2.	В качестве ответа будет получен массив с магазинами-партнерами 
+Поле success – флаг успешности запроса, data – массив с магазинами, id – идентификатор магазина, name – название магазина, delivery_info – информация о доставке, logo_url – ссылка на логотип, 
+redirect_url – ссылка для перехода в магазин-партнер, timestamp – время ответа на запрос, message – сообщение о статусе запроса
+{
+  "success": true,
+  "data": [
+    {
+      "id": "1",
+      "name": "METRO",
+      "delivery_info": "Ближайшая доставка сегодня 21:00–23:00",
+      "logo_url": "https://example.com/images/metro_logo.png",
+      "redirect_url": "https://metro.ru/delivery?source=petrushka"
+    },
+    {
+      "id": "2",
+      "name": "Ашан",
+      "delivery_info": "Ближайшая доставка сегодня 18:00–20:00",
+      "logo_url": "https://example.com/images/ashan_logo.png",
+      "redirect_url": "https://ashan.ru/delivery?source=petrushka"
+    },
+    {
+      "id": "3",
+      "name": "ВкусВилл",
+      "delivery_info": "Быстрая доставка от 20 до 60 минут",
+      "logo_url": "https://example.com/images/vkusvill_logo.png",
+      "redirect_url": "https://vkusvill.ru/delivery?source=petrushka"
+    },
+    {
+      "id": "4",
+      "name": "ВИКТОРИЯ",
+      "delivery_info": "Ближайшая доставка сегодня 17:00–19:00",
+      "logo_url": "https://example.com/images/viktoriya_logo.png",
+      "redirect_url": "https://viktoriya.ru/delivery?source=petrushka"
+    }
+  ],
+  "timestamp": "2023-10-05T09:41:00Z",
+  "message": "Список магазинов-партнёров успешно получен"
+}
